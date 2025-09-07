@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>JLaboPlus</title>
+    <meta
+      name="description"
+      content="テキストテキストテキストテキストテキストテキスト"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" href="img/tabicon.png" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@100..900&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- プラグイン「slick」のcssを読み込む -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ヘッダー -->
+    <header class="header">
+      <div class="container">
+        <h1 class="header__title">
+          <a href="index.html" class="header__title-link"
+            ><img
+              src="img/jlabo_logo.png"
+              alt="JLaboPlus"
+              class="header__title-logo"
+          /></a>
+        </h1>
+
+        <nav class="header__nav">
+          <ul class="header__link">
+            <li class="header__item">
+              <a href="index.html#STANDINGS">順位表</a>
+            </li>
+            <li class="header__item">
+              <a href="index.html#PLAYERS">注目選手</a>
+            </li>
+            <li class="header__item">
+              <a href="index.html#TEAMS">チーム一覧</a>
+            </li>
+            <li class="header__item">
+              <a href="index.html#FAQ">よくある質問</a>
+            </li>
+            <li class="header__item-faq">
+              <a href="./faq.html">お問い合わせ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!--ヘッダー：ハンバーガーメニュー-->
+        <div class="hamburger">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ヒーロービジュアル -->
+      <div class="mainvisual">
+        <img
+          src="img/herovisual1.jpg"
+          class="mainvisual__img"
+          alt="サッカーの写真"
+        />
+        <div class="mainvisual__over">
+          <p class="mainvisual__over-text">
+            この情熱が、<br />日常をぶち破る。
+          </p>
+        </div>
+      </div>
+
+      <p class="main__text">
+        一瞬のパスが、空気を変える。<br />
+        スタンドの静寂、そして爆発するような歓声。<br />
+        感情の波が、フィールドに揺れる。<br />
+        この90分が、日常を変えていく。<br />
+        サッカーには、心を揺らす力がある。
+      </p>
+
+      <!-- GALLERY -->
+      <section class="gallery">
+        <div class="slide__wrap">
+          <ul class="slide__list">
+            <li class="slide__item">
+              <img
+                src="img/gallery1.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery2.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery3.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery4.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery5.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery6.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+          </ul>
+
+          <ul class="slide__list">
+            <li class="slide__item">
+              <img
+                src="img/gallery1.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery2.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery3.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery4.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery5.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+
+            <li class="slide__item">
+              <img
+                src="img/gallery6.jpg"
+                alt="サッカーの写真"
+                class="slide__img"
+              />
+            </li>
+          </ul>
+        </div>
+
+        <div class="slide-reverse__wrap">
+          <ul class="slide-reverse__list">
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+          </ul>
+          <ul class="slide-reverse__list">
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+            <li class="slide-reverse__item">GALLERY</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 順位表 -->
+      <section class="standings bg-white" id="STANDINGS">
+        <div class="container">
+          <div class="sec sec-bg-white">
+            <p class="sec__big-title">STANDINGS</p>
+            <h2 class="sec__title">順位表</h2>
+          </div>
+
+          <div class="standings__content">
+            <ul class="standings__list">
+              <!-- liを順位分だけループさせる（後でWPループ化） -->
+              <li class="standings__item">
+                <span class="standings__rank">1</span>
+                <div class="standings__body">
+                  <span class="standings__team">いわきFC</span>
+                  <span class="standings__pts">勝ち点：80</span>
+                </div>
+              </li>
+              <li class="standings__item">
+                <span class="standings__rank">2</span>
+                <div class="standings__body">
+                  <span class="standings__team">水戸ホーリーホック</span>
+                  <span class="standings__pts">勝ち点：74</span>
+                </div>
+              </li>
+              <li class="standings__item">
+                <span class="standings__rank">3</span>
+                <div class="standings__body">
+                  <span class="standings__team">サガン鳥栖</span>
+                  <span class="standings__pts">勝ち点：72</span>
+                </div>
+              </li>
+              <li class="standings__item">
+                <span class="standings__rank">4</span>
+                <div class="standings__body">
+                  <span class="standings__team">大分トリニータ</span>
+                  <span class="standings__pts">勝ち点：65</span>
+                </div>
+              </li>
+              <li class="standings__item">
+                <span class="standings__rank">5</span>
+                <div class="standings__body">
+                  <span class="standings__team">大宮アルディージャ</span>
+                  <span class="standings__pts">勝ち点：49</span>
+                </div>
+              </li>
+              <li class="standings__item standings__item-hid hidden">
+                <span class="standings__rank">6</span>
+                <div class="standings__body">
+                  <span class="standings__team">ベガルタ仙台</span>
+                  <span class="standings__pts">勝ち点：45</span>
+                </div>
+              </li>
+              <li class="standings__item standings__item-hid hidden">
+                <span class="standings__rank">7</span>
+                <div class="standings__body">
+                  <span class="standings__team">コンサドーレ札幌</span>
+                  <span class="standings__pts">勝ち点：43</span>
+                </div>
+              </li>
+              <li class="standings__item standings__item-hid hidden">
+                <span class="standings__rank">8</span>
+                <div class="standings__body">
+                  <span class="standings__team">FC今治</span>
+                  <span class="standings__pts">勝ち点：41</span>
+                </div>
+              </li>
+            </ul>
+
+            <span class="oc__toggle"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 注目選手 -->
+      <section class="players" id="PLAYERS">
+        <div class="players__wrapper">
+          <div class="container">
+            <div class="sec">
+              <p class="sec__big-title">KEY PLAYERS</p>
+              <h2 class="sec__title">注目選手</h2>
+            </div>
+          </div>
+
+          <div class="players__content">
+            <ul class="players__list">
+              <li class="players__item">
+                <img
+                  src="img/tanimura_img.jpg"
+                  alt="谷村海那選手の写真"
+                  class="players__img"
+                />
+
+                <div class="players__info">
+                  <div class="players__team">
+                    <img
+                      src="img/iwakifc_logo.PNG"
+                      alt="いわきFCロゴ"
+                      class="players__team-logo"
+                    />
+                    <span class="players__team-name">いわきFC</span>
+                  </div>
+                  <h3 class="players__name">谷村 海那</h3>
+                  <p class="players__desc">
+                    得点力において際立った存在で、試合の流れを左右する決定的なプレーヤー。
+                    優れたポジショニングと鋭い判断力で、どんな状況でもゴールチャンスを作り出す。
+                    攻撃の起点としても機能し、チームにとっては欠かせない存在。
+                    まさに「勝利を背負う絶対的エース」と言えるだろう。
+                  </p>
+                </div>
+              </li>
+
+              <li class="players__item">
+                <img
+                  src="img/arima_img.jpg"
+                  alt="有馬幸太郎選手の写真"
+                  class="players__img"
+                />
+
+                <div class="players__info">
+                  <div class="players__team">
+                    <img
+                      src="img/trinita_logo.png"
+                      alt="大分トリニータロゴ"
+                      class="players__team-logo"
+                    />
+                    <span class="players__team-name">大分トリニータ</span>
+                  </div>
+                  <h3 class="players__name">有馬 幸太郎</h3>
+                  <p class="players__desc">
+                    目立たない場面でも全力を尽くし、コツコツ積み重ねた努力で信頼を勝ち取ってきた選手。
+                    誰よりも泥臭く、誰よりも諦めない姿勢で、味方の士気を鼓舞し続ける。
+                    プレーだけでなく声や振る舞いでもチームを支える、まさに「魂のプレイヤー」。
+                  </p>
+                </div>
+              </li>
+
+              <li class="players__item">
+                <img
+                  src="img/nishikawa_img.jpg"
+                  alt="西川潤選手の写真"
+                  class="players__img"
+                />
+
+                <div class="players__info">
+                  <div class="players__team">
+                    <img
+                      src="img/sagantosu_logo.png"
+                      alt="サガン鳥栖ロゴ"
+                      class="players__team-logo"
+                    />
+                    <span class="players__team-name">サガン鳥栖</span>
+                  </div>
+                  <h3 class="players__name">西川 潤</h3>
+                  <p class="players__desc">
+                    視野の広さと的確な判断力で、ピッチ全体をコントロールする頭脳派の中心選手。
+                    冷静に試合の流れを読み、必要なタイミングで適切なパスや指示を出す。
+                    攻守のバランスを保ちつつ、ゲームメイクを担うチームの「司令塔」的存在。
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- チーム一覧 -->
+      <section class="teams" id="TEAMS">
+        <div class="container">
+          <div class="sec">
+            <p class="sec__big-title">TEAMS</p>
+            <h2 class="sec__title">チーム一覧</h2>
+          </div>
+
+          <div class="teams__contents">
+            <ul class="teams__list">
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/consadole_logo.webp"
+                    alt="コンサドーレ札幌"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">コンサドーレ札幌</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="./team.html" class="teams__link">
+                  <img
+                    src="img/iwakifc_logo.PNG"
+                    alt="いわきFC"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">いわきFC</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/HollyHock_logo.webp"
+                    alt="水戸ホーリーホック"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">水戸ホーリーホック</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/ardija_logo.png"
+                    alt="大宮アルディージャ"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">大宮アルディージャ</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/renofa_logo.png"
+                    alt="レノファ山口"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">レノファ山口</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/ehimefc_logo.png"
+                    alt="愛媛FC"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">愛媛FC</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/sagantosu_logo.png"
+                    alt="サガン鳥栖"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">サガン鳥栖</span>
+                </a>
+              </li>
+              <li class="teams__item">
+                <a href="#" class="teams__link">
+                  <img
+                    src="img/trinita_logo.png"
+                    alt="大分トリニータ"
+                    class="teams__logo"
+                  />
+                  <span class="teams__name">大分トリニータ</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- よくあるご質問 -->
+      <section class="faq bg-white" id="FAQ">
+        <div class="container">
+          <div class="sec sec-bg-white">
+            <p class="sec__big-title">FAQ</p>
+            <h2 class="sec__title">よくあるご質問</h2>
+          </div>
+
+          <div class="container">
+            <ul class="faq__list">
+              <li class="faq__item">
+                <div class="faq__button">
+                  <div class="faq__question-wrapper">
+                    <span class="faq__label">Q</span>
+                    <p class="faq__question-text">
+                      チケットはどこで購入できますか？
+                    </p>
+                  </div>
+                  <span class="oc__toggle"></span>
+                </div>
+
+                <div class="faq__answer-wrapper hidden">
+                  <span class="faq__label">A</span>
+                  <p class="faq__answer-text">
+                    Jリーグ公式サイトの各試合ページから購入できます。
+                    <br />販売状況や座席の種類もここで確認できます。
+                  </p>
+                </div>
+              </li>
+
+              <li class="faq__item">
+                <div class="faq__button">
+                  <div class="faq__question-wrapper">
+                    <span class="faq__label">Q</span>
+                    <p class="faq__question-text">
+                      試合の配信はどこで観られますか？
+                    </p>
+                  </div>
+                  <span class="oc__toggle"></span>
+                </div>
+
+                <div class="faq__answer-wrapper hidden">
+                  <span class="faq__label">A</span>
+                  <p class="faq__answer-text">
+                    DAZNで全試合ライブ配信されています。
+                    <br />見逃し配信も対応しています。
+                  </p>
+                </div>
+              </li>
+
+              <li class="faq__item">
+                <div class="faq__button">
+                  <div class="faq__question-wrapper">
+                    <span class="faq__label">Q</span>
+                    <p class="faq__question-text">
+                      試合の日程や開催スタジアムはどこで確認できますか？
+                    </p>
+                  </div>
+                  <span class="oc__toggle"></span>
+                </div>
+
+                <div class="faq__answer-wrapper hidden">
+                  <span class="faq__label">A</span>
+                  <p class="faq__answer-text">
+                    Jリーグ公式サイトで確認できます。
+                    <br />日程は変更されることがあるので、直前のチェックをおすすめします。
+                  </p>
+                </div>
+              </li>
+
+              <li class="faq__item">
+                <div class="faq__button">
+                  <div class="faq__question-wrapper">
+                    <span class="faq__label">Q</span>
+                    <p class="faq__question-text">
+                      スタジアムに駐車場はありますか？
+                    </p>
+                  </div>
+                  <span class="oc__toggle"></span>
+                </div>
+
+                <div class="faq__answer-wrapper hidden">
+                  <span class="faq__label">A</span>
+                  <p class="faq__answer-text">
+                    スタジアムによって異なります。<br />
+                    多くの場合、公共交通機関の利用が推奨されています。<br />
+                    詳しくは各チームのサイトをご確認ください。
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer bg-footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__info">
+            <h3 class="footer__heading">INFORMATION</h3>
+
+            <address class="footer__address">
+              <p class="footer__company">ジェイラボプラス株式会社</p>
+              <div class="footer__address-block">
+                〒153-0047<br />
+                東京都目黒区上目黒3丁目15-21<br />
+                スポーツビル5F
+              </div>
+              <p class="footer__tel">01-234-567</p>
+            </address>
+          </div>
+
+          <div class="footer__social">
+            <h3 class="footer__heading">FOLLOW US</h3>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  class="footer__link"
+                  ><img
+                    src="img/instagram_icon.png"
+                    alt="Instagramのアイコン"
+                    class="footer__icon"
+                  />Instagram</a
+                >
+              </li>
+              <li class="footer__item">
+                <a href="https://x.com/" target="_blank" class="footer__link"
+                  ><img
+                    src="img/x_icon.png"
+                    alt="Xのアイコン"
+                    class="footer__icon"
+                  />X</a
+                >
+              </li>
+              <li class="footer__item">
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  class="footer__link"
+                  ><img
+                    src="img/facebook_icon.png"
+                    alt="facebookのアイコン"
+                    class="footer__icon"
+                  />Facebook</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__logo">JLABO+</div>
+
+        <div class="footer__copy">&copy; 2025 J Lab Plas Inc.</div>
+      </div>
+    </footer>
+
+    <!-- プラグイン「slick」のjsを読み込む -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
