@@ -1,0 +1,55 @@
+
+//フォントカラー
+$c-main: #0a1f44; // メインテキストカラー
+$c-sub: #f0f4fa; // サブテキストカラー
+$c-sec-title: #3a4d6d; // ビッグヘッダータイトルカラー
+$c-sec-title-w: #dce6f5; //ビックヘッダーbg white
+$c-accent: #d00413; // アクセントカラー（強調など）
+$c-hover: #b71c1c; //アクセントカラーのホバー時のカラー
+$c-border: #d9d9d9; // 境界線・下線用カラー
+$c-bg: #fff; //背景色
+$c-shadow: rgba(100, 98, 98, 0.5); // シャドウ色
+$c-header-bg: rgba(240, 244, 250, 0.8); // ヘッダー背景色
+$c-hero-bg: rgba(10, 31, 68, 0.4); // ヒーロービジュアル背景色
+$c-header-logo: rgba(240, 244, 250, 0.2); //ヘッダーのロゴ
+
+// フォントサイズ
+$f-size-base: 16px; // 通常のテキスト（本文など）
+$f-size-sm: 14px; // 小さめのテキスト（補足、注釈など）
+$f-size-md: 20px; // 少し大きめのテキスト（本文強調など）
+$f-size-lg: 24px; // 大きめのテキスト（小見出し、ボタンなど）
+$f-size-subtitle: 32px; // サブタイトル用（セクション見出しなど）
+$f-size-rank: 48px; //StandingsのRank用
+$f-size-big-header: 80px; // ビッグヘッダー用（ページタイトルなど）
+$f-size-catch: 64px; // キャッチコピー用（ヒーロービジュアルなど）
+$f-size-gal: 80px; // 特大の飾り文字用（GALLERYなどの装飾）
+$f-size-deco: 128px; // 特大の飾り文字用（GALLERYなどの装飾）
+
+//Font Family
+$f-family-main: "M PLUS 1", sans-serif;
+$f-family-sub: "Noto Sans JP", "Helvetica Neue", sans-serif;
+$f-family-big-text: "Open Sans", sans-serif;
+
+// Font Weights
+$f-weight-regular: 400;
+$f-weight-bold: 700;
+$f-weight-extra-bold: 800;
+
+// Font Style presets
+$f-style-main: $f-weight-bold $f-family-main;
+$f-style-sub: $f-weight-regular $f-size-md/2 $f-family-sub; //テキスト
+$f-style-big-header: italic $f-weight-extra-bold $f-size-big-header/1
+  $f-family-big-text; //ビックヘッダー
+$f-style-gallery: italic $f-weight-extra-bold $f-size-deco/1 $f-family-big-text; //GALLERYの飾り文字
+$f-style-gallery-rp: italic $f-weight-extra-bold $f-size-gal/1
+  $f-family-big-text; //GALLERYの飾り文字
+$f-style-rank: italic $f-weight-bold $f-size-rank/1 $f-family-big-text; //standingsのrank
+$f-style-standing: $f-weight-bold $f-size-lg/1 $f-family-main; //standingsのteam,point
+$f-style-faq: italic $f-weight-bold $f-size-subtitle/1 $f-family-big-text; //faqのQA
+$f-style-title: $f-weight-bold $f-size-lg/1 $f-family-main; //フッターのtitle
+$f-style-text: $f-weight-regular $f-size-sm/1 $f-family-main; //フッターのtext
+$f-style-logo: italic $f-weight-extra-bold $f-size-deco/1 $f-family-big-text; //フッターのLogo
+
+// 行間
+$line-height-default: 2;
+$line-height-heading: 3;

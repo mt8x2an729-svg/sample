@@ -1,0 +1,28 @@
+//スマホ（500px以下）
+@mixin SP-MINI {
+  @media (max-width: 400px) {
+    @content;
+  }
+}
+
+// スマホ
+@mixin SP {
+  @media (max-width: 600px) {
+    @content;
+  }
+}
+
+
+// タブレット
+@mixin TB {
+  @media (max-width: 900px) {
+    @content;
+  }
+}
+
+// PC
+@mixin PC {
+  @media (max-width: 1200px) {
+    @content;
+  }
+}
