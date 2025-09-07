@@ -501,6 +501,7 @@ body {
   view-timeline-name: --players-scroll;
 }
 .players__content {
+  display: flex;
   height: 70%;
   align-items: center;
   overflow: hidden;
@@ -526,7 +527,8 @@ body {
   box-shadow: 10px 10px 4px rgba(100, 98, 98, 0.5);
 }
 .players__img {
-  width: 45%;
+  width: 47%;
+  height: auto;
   -o-object-fit: cover;
      object-fit: cover;
 }

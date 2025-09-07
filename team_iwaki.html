@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>JLaboPlus</title>
+    <meta
+      name="description"
+      content="テキストテキストテキストテキストテキストテキスト"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" href="img/tabicon.png" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@100..900&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- プラグイン「slick」のcssを読み込む -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ヘッダー -->
+    <header class="header">
+      <div class="container">
+        <h1 class="header__title">
+          <a href="index.html" class="header__title-link"
+            ><img
+              src="img/jlabo_logo.png"
+              alt="JLaboPlus"
+              class="header__title-logo"
+          /></a>
+        </h1>
+
+        <nav class="header__nav">
+          <ul class="header__link">
+            <li class="header__item">
+              <a href="index.html#STANDINGS">順位表</a>
+            </li>
+            <li class="header__item">
+              <a href="index.html#PLAYERS">注目選手</a>
+            </li>
+            <li class="header__item">
+              <a href="index.html#TEAMS">チーム一覧</a>
+            </li>
+            <li class="header__item">
+              <a href="index.html#FAQ">よくある質問</a>
+            </li>
+            <li class="header__item-faq">
+              <a href="./faq.html">お問い合わせ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!--ヘッダー：ハンバーガーメニュー-->
+        <div class="hamburger">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="team">
+      <!-- クラブ名 -->
+      <div class="club">
+        <div class="club__inner">
+          <img
+            src="img/iwakifc_logo.png"
+            alt="いわきFCロゴ"
+            class="club__logo"
+          />
+          <h2 class="club__title">いわきFC</h2>
+        </div>
+      </div>
+
+      <!-- ヒーロービジュアル -->
+      <div class="container">
+        <div class="teamvisual">
+          <img
+            src="img/iwakifc_main.jpg"
+            alt="チーム写真"
+            class="teamvisual__image"
+          />
+          <p class="teamvisual__desc">
+            J2リーグに所属する地域密着型のサッカークラブです。ホームタウンの皆さまに支えられながら、選手・スタッフ一丸となって日々のトレーニングと試合に取り組んでいます。最後まであきらめない姿勢や、若手選手の積極的な起用など、フレッシュで熱意あるプレーが特徴です。スタジアムではファンやサポーターとの一体感を大切にし、地域とともに成長するチームを目指しています。
+          </p>
+        </div>
+      </div>
+
+      <section class="history">
+        <div class="container">
+          <h3 class="history__subtitle">経歴</h3>
+          <ul class="history__list">
+            <li class="history__item">
+              2001年　クラブ創設。地域リーグに加盟し、活動をスタート
+            </li>
+            <li class="history__item">
+              2006年　JFL（日本フットボールリーグ）に昇格
+            </li>
+            <li class="history__item">
+              2012年　Jリーグ準加盟が承認され、J3リーグ参加に向けた準備を開始
+            </li>
+            <li class="history__item">2014年　J3リーグ開幕とともに正式参入</li>
+            <li class="history__item">
+              2017年　J3で年間3位となり、入れ替え戦を経てJ2昇格
+            </li>
+            <li class="history__item">2023年　J2リーグで過去最高の6位を記録</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="access container">
+        <h3 class="access__subtitle">スタジアムへのアクセス</h3>
+
+        <div class="access__inner">
+          <ul class="access__list">
+            <li class="access__item">
+              <div class="access__title">
+                <img
+                  src="img/pin_logo.png"
+                  alt="ピンの画像"
+                  class="access__pin"
+                />スタジアム名
+              </div>
+              <p class="access__text">ハワイアンズスタジアムいわき</p>
+            </li>
+            <li class="access__item">
+              <div class="access__title">
+                <img
+                  src="img/pin_logo.png"
+                  alt="ピンの画像"
+                  class="access__pin"
+                />公共交通機関でお越しの方
+              </div>
+              <p class="access__text">JR湯本駅から徒歩約15分</p>
+            </li>
+            <li class="access__item">
+              <div class="access__title">
+                <img
+                  src="img/pin_logo.png"
+                  alt="ピンの画像"
+                  class="access__pin"
+                />お車でお越しの方
+              </div>
+              <p class="access__text">
+                スタジアム周辺に専用駐車場はありません。近隣の有料駐車場または公共交通機関のご利用をおすすめします。
+              </p>
+            </li>
+          </ul>
+
+          <div class="access__maps">
+            <div class="access__title">
+              <img
+                src="img/pin_logo.png"
+                alt="ピンの画像"
+                class="access__pin"
+              />
+              地図
+            </div>
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3185.685376126407!2d140.8617988748924!3d37.01730155543309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x602111ea8dbaadb9%3A0x825149d3c1a6a8e2!2z44OP44Ov44Kk44Ki44Oz44K644K544K_44K444Ki44Og44GE44KP44GN!5e0!3m2!1sja!2sjp!4v1753619206279!5m2!1sja!2sjp"
+              width="100%"
+              height="350"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="access__map"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer bg-footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__info">
+            <h3 class="footer__heading">INFORMATION</h3>
+
+            <address class="footer__address">
+              <p class="footer__company">ジェイラボプラス株式会社</p>
+              <div class="footer__address-block">
+                〒153-0047<br />
+                東京都目黒区上目黒3丁目15-21<br />
+                スポーツビル5F
+              </div>
+              <p class="footer__tel">01-234-567</p>
+            </address>
+          </div>
+
+          <div class="footer__social">
+            <h3 class="footer__heading">FOLLOW US</h3>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  class="footer__link"
+                  ><img
+                    src="img/instagram_icon.png"
+                    alt="Instagramのアイコン"
+                    class="footer__icon"
+                  />Instagram</a
+                >
+              </li>
+              <li class="footer__item">
+                <a href="https://x.com/" target="_blank" class="footer__link"
+                  ><img
+                    src="img/x_icon.png"
+                    alt="Xのアイコン"
+                    class="footer__icon"
+                  />X</a
+                >
+              </li>
+              <li class="footer__item">
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  class="footer__link"
+                  ><img
+                    src="img/facebook_icon.png"
+                    alt="facebookのアイコン"
+                    class="footer__icon"
+                  />Facebook</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__logo">JLABO+</div>
+
+        <div class="footer__copy">&copy; 2025 J Lab Plas Inc.</div>
+      </div>
+    </footer>
+
+    <!-- プラグイン「slick」のjsを読み込む -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
